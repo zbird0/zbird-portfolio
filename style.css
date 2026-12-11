@@ -31,3 +31,7 @@ article img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:co
 .button:hover{background:#53132b}
 .footer{border-top:1px solid var(--line)}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.support{align-items:stretch;flex-direction:column}}
+.catalog-nav{display:flex;flex-wrap:wrap;gap:.4rem .65rem;padding-block:1rem;border-bottom:1px solid var(--line)}
+.catalog-nav a{padding-inline:.65rem;border:1px solid var(--line);border-radius:.5rem;background:var(--paper)}
+.card-copy h3{margin-bottom:.35rem}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
